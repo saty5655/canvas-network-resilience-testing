@@ -1,0 +1,26 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background: #171923;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+canvas {
+    display: block;
+    margin: 0 auto;
+    width: 800px;
+    height: 450px;
+    border: 2px solid #555;
+    background: #242936;
+    max-width: none;
+}
+
+#connection-status {
+    color: #facc15;
+}
+
+#state-info {
+    color: #cbd5e1;
+}
